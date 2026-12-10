@@ -1,0 +1,4 @@
+# Normalize text line endings in the repo so CI and Windows checkouts agree.
+* text=auto eol=lf
+*.png binary
+*.jpg binary

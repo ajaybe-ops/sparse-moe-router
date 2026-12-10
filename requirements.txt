@@ -1,0 +1,3 @@
+# The only runtime dependency. CPU wheels are fine; CUDA users can install
+# their platform build and this constraint still holds.
+torch>=2.1
